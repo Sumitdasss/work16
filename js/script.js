@@ -13,7 +13,7 @@ if(num >= 18 ){
 console.log("you can marry")
 }
 else{
-    console.log("Sorry:: you need  more time to pass marrege aprovela")
+    console.log("Sorry:: you need  more age to pass marrege aprovela")
 }
 // ==================================
 // ==================================
@@ -42,7 +42,7 @@ else{
 let marks = 81
 
 if (marks < 0 || marks > 100) {
-    console.log("Error::you cannot write this type of number")
+    console.log("Error::you cannot write this type of formate number")
 }
 else if(marks >= 33 && marks <= 39){
 console.log("you got D gerad")
@@ -66,3 +66,22 @@ else{
     console.log("you are fail")
 }
 // ==================================
+// ==================================
+let email = ".....4612@gmail.com"
+if(email == ".....4612@gmail.com"){
+console.log("Email macth")
+console.log("This email alrady exijist")
+}
+else{
+    console.log("your email is in valide")
+}
+// ==================================
+// ==================================
+let password = 333333
+if(password == 333333){
+    console.log("password right")
+    console.log("This password alrady exijist")
+}
+else{
+    console.log("your password was incorrect")
+}
